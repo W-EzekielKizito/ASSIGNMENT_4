@@ -6,4 +6,10 @@ public class UnebRegistration {
         candidate = new Candidate(name, school, centre, paid);
         regId = "UNEB-" + Candidate.examYear + "-" + centre;
     }
+    double paidTotal(double extraAmount) {
+    return "REGISTERED".equals(candidate.status) ? Candidate.regFee : extraAmount;
+    }
+    void showInfo() {
+    System.out.println(regId + " | " + candidate.name + " | " + candidate.status);
+    }
 }
