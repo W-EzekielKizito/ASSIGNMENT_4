@@ -20,4 +20,7 @@ public class Candidate {
         status = "PENDING";
         centre = "DEFAULT-CENTRE";
     }
+
+    public Candidate(String name, String school, String centre, double paid) {
+    }
 }
